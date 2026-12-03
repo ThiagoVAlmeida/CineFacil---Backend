@@ -3,10 +3,10 @@ import { fetchMovies } from '../lib/tmdb.js';
 
 export default async function handler(req, res) {
     const allowedOrigins = [
-        process.env.FRONTEND_URL,
+        'https://thiagovalmeida.github.io',
         'http://localhost:3000',
         'http://127.0.0.1:3000'
-    ].filter(Boolean);
+    ];
 
     const origin = req.headers.origin;
 
